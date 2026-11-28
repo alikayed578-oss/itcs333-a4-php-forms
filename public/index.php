@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 error_reporting(E_ALL);
+
+require_once __DIR__ . '/../src/validate.php';
 /**
  * ITCS333 A4 starter — contact form.
  * Requirements (see README rubric):
@@ -56,7 +58,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 
-require_once __DIR__ . '/../src/validate.php';
+
 
 // TODO: implement the form handling here.
 ?>
@@ -76,7 +78,7 @@ require_once __DIR__ . '/../src/validate.php';
     <?php } ?>
     <br>
 
-    
+
     <label>Email <input type="text" name="email" value="<?= e($email) ?>"></label>
     <?php if (isset($errors['email'])) { ?>
       <span class="error"><?= e($errors['email']) ?></span>
